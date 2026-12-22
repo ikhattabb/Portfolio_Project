@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.section {
+  @apply min-h-screen w-full relative
+    flex items-center
+    justify-center text-center
+    flex-col gap-10 text-white p-8 md:p-24;
+}
+
+::selection {
+  background-color: tomato;
+}
